@@ -1,7 +1,7 @@
-- streamlit
-- pandas
-- numpy
-- nltk
-- scikit-learn
-- sentence-transformers
-- chromadb
+streamlit
+pandas
+numpy
+nltk
+scikit-learn
+sentence-transformers
+chromadb
